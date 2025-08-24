@@ -1,0 +1,2721 @@
+.magazine-sample-main {
+    background-color: #edeff0;
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    width: 100vw;
+  }
+  
+  .magazine-sample-main .div {
+    background-color: #edeff0;
+    overflow: hidden;
+    width: 1366px;
+    height: 5155px;
+    position: relative;
+  }
+  
+  .magazine-sample-main .footer {
+    position: absolute;
+    width: 1366px;
+    height: 795px;
+    top: 4360px;
+    left: 0;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .element-universal-UI {
+    position: absolute;
+    width: 263px;
+    height: 20px;
+    top: 699px;
+    left: 990px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--medium-medium-regular-text-font-size);
+    text-align: right;
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .universal-s-business {
+    position: absolute;
+    width: 750px;
+    height: 40px;
+    top: 699px;
+    left: 113px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .divider-horizontal {
+    width: 1140px;
+    top: 659px;
+    left: 113px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .button-medium-round {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 585px;
+    left: 1213px;
+  }
+  
+  .magazine-sample-main .img {
+    left: 1158px;
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 585px;
+  }
+  
+  .magazine-sample-main .button-medium-round-2 {
+    left: 1103px;
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 585px;
+  }
+  
+  .magazine-sample-main .button-medium-round-3 {
+    left: 1048px;
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 585px;
+  }
+  
+  .magazine-sample-main .your-ad-choise {
+    position: absolute;
+    height: 20px;
+    top: 594px;
+    left: 569px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .advertise {
+    position: absolute;
+    height: 20px;
+    top: 594px;
+    left: 459px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .work-with-us {
+    position: absolute;
+    height: 20px;
+    top: 594px;
+    left: 315px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .contact-us {
+    position: absolute;
+    height: 20px;
+    top: 594px;
+    left: 193px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .logo-symbol {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 580px;
+    left: 113px;
+  }
+  
+  .magazine-sample-main .divider-horizontal-2 {
+    width: 1140px;
+    top: 549px;
+    left: 113px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .menu {
+    position: absolute;
+    width: 1140px;
+    height: 240px;
+    top: 245px;
+    left: 113px;
+  }
+  
+  .magazine-sample-main .text-wrapper {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 219px;
+    left: 975px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-2 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 184px;
+    left: 975px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-3 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 149px;
+    left: 975px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-4 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 114px;
+    left: 975px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-5 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 975px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-6 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 34px;
+    left: 975px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line {
+    position: absolute;
+    width: 165px;
+    height: 5px;
+    top: 0;
+    left: 975px;
+    background-color: var(--greybluegreyblue-75);
+  }
+  
+  .magazine-sample-main .text-wrapper-7 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 184px;
+    left: 780px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-8 {
+    top: 149px;
+    color: var(--basegrey-85);
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    left: 780px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-9 {
+    top: 114px;
+    color: var(--basegrey-85);
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    left: 780px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-10 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 780px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-11 {
+    top: 34px;
+    color: var(--basegrey-100);
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    left: 780px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line-2 {
+    left: 780px;
+    background-color: var(--greengreen-75);
+    position: absolute;
+    width: 195px;
+    height: 5px;
+    top: 0;
+  }
+  
+  .magazine-sample-main .text-wrapper-12 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 219px;
+    left: 585px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-13 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 184px;
+    left: 585px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-14 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 149px;
+    left: 585px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-15 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 114px;
+    left: 585px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-16 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 585px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-17 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 34px;
+    left: 585px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line-3 {
+    left: 585px;
+    background-color: var(--orangeorange-75);
+    position: absolute;
+    width: 195px;
+    height: 5px;
+    top: 0;
+  }
+  
+  .magazine-sample-main .text-wrapper-18 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 149px;
+    left: 390px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-19 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 114px;
+    left: 390px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-20 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 390px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-21 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 34px;
+    left: 390px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line-4 {
+    left: 390px;
+    background-color: var(--blueblue-75);
+    position: absolute;
+    width: 195px;
+    height: 5px;
+    top: 0;
+  }
+  
+  .magazine-sample-main .text-wrapper-22 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 219px;
+    left: 195px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-23 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 184px;
+    left: 195px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-24 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 114px;
+    left: 195px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-25 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 149px;
+    left: 195px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .art-design {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 195px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-26 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 34px;
+    left: 195px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line-5 {
+    left: 195px;
+    background-color: var(--purplepurple-75);
+    position: absolute;
+    width: 195px;
+    height: 5px;
+    top: 0;
+  }
+  
+  .magazine-sample-main .text-wrapper-27 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 184px;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-28 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 149px;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-29 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 114px;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-30 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 79px;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-31 {
+    position: absolute;
+    width: 165px;
+    height: 20px;
+    top: 34px;
+    left: 0;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .line-6 {
+    left: 0;
+    background-color: var(--redred-75);
+    position: absolute;
+    width: 195px;
+    height: 5px;
+    top: 0;
+  }
+  
+  .magazine-sample-main .button-medium-text {
+    all: unset;
+    box-sizing: border-box;
+    position: absolute;
+    width: 119px;
+    height: 40px;
+    top: 135px;
+    left: 785px;
+    background-color: var(--blueblue-75);
+    border-radius: 20px;
+  }
+  
+  .magazine-sample-main .label {
+    position: absolute;
+    height: 20px;
+    top: 9px;
+    left: 29px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basewhite);
+    font-size: var(--medium-medium-bold-text-font-size);
+    text-align: center;
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .forms-input {
+    position: absolute;
+    width: 313px;
+    height: 40px;
+    top: 135px;
+    left: 462px;
+    background-color: var(--basewhite);
+    border-radius: 5px;
+    border: 1px solid;
+    border-color: #d9dadb;
+  }
+  
+  .magazine-sample-main .placeholder {
+    position: absolute;
+    height: 20px;
+    top: 8px;
+    left: 14px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .subscribe-now-and-ge {
+    position: absolute;
+    width: 750px;
+    height: 50px;
+    top: 59px;
+    left: 308px;
+    font-family: var(--headline-headline-2-font-family);
+    font-weight: var(--headline-headline-2-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-2-font-size);
+    text-align: center;
+    letter-spacing: var(--headline-headline-2-letter-spacing);
+    line-height: var(--headline-headline-2-line-height);
+    font-style: var(--headline-headline-2-font-style);
+  }
+  
+  .magazine-sample-main .overlap {
+    position: absolute;
+    width: 1366px;
+    height: 690px;
+    top: 3670px;
+    left: 0;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .element {
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    top: 460px;
+    left: 990px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-32 {
+    width: 213px;
+    height: 15px;
+    position: absolute;
+    top: 124px;
+    left: 25px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .p {
+    position: absolute;
+    width: 213px;
+    height: 60px;
+    top: 54px;
+    left: 25px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-33 {
+    position: absolute;
+    width: 213px;
+    height: 25px;
+    top: 24px;
+    left: 25px;
+    font-family: var(--headline-headline-5-font-family);
+    font-weight: var(--headline-headline-5-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-5-font-size);
+    letter-spacing: var(--headline-headline-5-letter-spacing);
+    line-height: var(--headline-headline-5-line-height);
+    font-style: var(--headline-headline-5-font-style);
+  }
+  
+  .magazine-sample-main .element-2 {
+    top: 460px;
+    left: 698px;
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .overlap-wrapper {
+    position: absolute;
+    width: 555px;
+    height: 370px;
+    top: 60px;
+    left: 698px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .overlap-group {
+    position: relative;
+    width: 490px;
+    height: 352px;
+    top: 18px;
+    left: 35px;
+  }
+  
+  .magazine-sample-main .overlap-2 {
+    position: absolute;
+    width: 490px;
+    height: 352px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .image {
+    position: absolute;
+    width: 275px;
+    height: 352px;
+    top: 0;
+    left: 215px;
+  }
+  
+  .magazine-sample-main .overlap-group-2 {
+    position: relative;
+    height: 352px;
+  }
+  
+  .magazine-sample-main .oval {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    top: 47px;
+    left: 15px;
+  }
+  
+  .magazine-sample-main .image-2 {
+    position: absolute;
+    width: 248px;
+    height: 352px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .had-a-job-interview {
+    position: absolute;
+    width: 243px;
+    height: 90px;
+    top: 51px;
+    left: 0;
+    font-family: var(--headline-headline-3-font-family);
+    font-weight: var(--headline-headline-3-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-3-font-size);
+    letter-spacing: var(--headline-headline-3-letter-spacing);
+    line-height: var(--headline-headline-3-line-height);
+    font-style: var(--headline-headline-3-font-style);
+  }
+  
+  .magazine-sample-main .button {
+    all: unset;
+    box-sizing: border-box;
+    position: absolute;
+    width: 138px;
+    height: 40px;
+    top: 262px;
+    left: 0;
+    background-color: var(--blueblue-75);
+    border-radius: 20px;
+  }
+  
+  .magazine-sample-main .icon-arrow {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 10px;
+    left: 98px;
+  }
+  
+  .magazine-sample-main .label-2 {
+    position: absolute;
+    height: 20px;
+    top: 9px;
+    left: 25px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basewhite);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .try-to-understand-th {
+    position: absolute;
+    width: 213px;
+    height: 80px;
+    top: 156px;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .careers {
+    position: absolute;
+    width: 213px;
+    height: 15px;
+    top: 16px;
+    left: 0;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--greybluegreyblue-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .element-3 {
+    position: absolute;
+    width: 555px;
+    height: 570px;
+    top: 60px;
+    left: 113px;
+  }
+  
+  .magazine-sample-main .element-4 {
+    position: absolute;
+    width: 263px;
+    height: 770px;
+    top: 2140px;
+    left: 990px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-34 {
+    position: absolute;
+    height: 20px;
+    top: 735px;
+    left: 97px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    text-align: center;
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .divider-horizontal-3 {
+    width: 263px;
+    top: 724px;
+    left: 0;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-3 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 646px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .text-wrapper-35 {
+    position: absolute;
+    height: 50px;
+    top: 3px;
+    left: 102px;
+    opacity: 0.08;
+    font-family: "Lato", Helvetica;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--basegrey-100);
+    font-size: 70px;
+    text-align: right;
+    letter-spacing: 0;
+    line-height: 50px;
+    white-space: nowrap;
+  }
+  
+  .magazine-sample-main .text-wrapper-36 {
+    position: absolute;
+    width: 143px;
+    height: 15px;
+    top: 45px;
+    left: 0;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-37 {
+    position: absolute;
+    width: 143px;
+    height: 40px;
+    top: 0;
+    left: 0;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .image-3 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 647px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-184.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-4 {
+    width: 213px;
+    top: 629px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-4 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 551px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .text-wrapper-38 {
+    height: 50px;
+    top: 3px;
+    left: 105px;
+    opacity: 0.08;
+    font-style: italic;
+    color: var(--basegrey-100);
+    font-size: 70px;
+    text-align: right;
+    line-height: 50px;
+    position: absolute;
+    font-family: "Lato", Helvetica;
+    font-weight: 400;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+  
+  .magazine-sample-main .image-4 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 552px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-183.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-5 {
+    width: 213px;
+    top: 534px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-5 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 456px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .image-5 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 457px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-182.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-6 {
+    width: 213px;
+    top: 439px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-6 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 361px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .image-6 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 362px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-181.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-7 {
+    width: 213px;
+    top: 344px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-7 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 266px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .image-7 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 267px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-180.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-8 {
+    width: 213px;
+    top: 249px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-8 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 171px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .image-8 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 172px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-179.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-9 {
+    width: 213px;
+    top: 154px;
+    left: 25px;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .overlap-9 {
+    position: absolute;
+    width: 143px;
+    height: 60px;
+    top: 76px;
+    left: 95px;
+  }
+  
+  .magazine-sample-main .image-9 {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    top: 77px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-178.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-10 {
+    width: 263px;
+    top: 59px;
+    left: 0;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .recommended-for-you {
+    position: absolute;
+    width: 213px;
+    height: 20px;
+    top: 19px;
+    left: 25px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .element-5 {
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    top: 3365px;
+    left: 113px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-10.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-39 {
+    height: 15px;
+    top: 199px;
+    left: 504px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-heart {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 200px;
+    left: 484px;
+  }
+  
+  .magazine-sample-main .text-wrapper-40 {
+    height: 15px;
+    top: 199px;
+    left: 453px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-comment {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 200px;
+    left: 433px;
+  }
+  
+  .magazine-sample-main .text-wrapper-41 {
+    position: absolute;
+    height: 15px;
+    top: 199px;
+    left: 386px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-42 {
+    position: absolute;
+    width: 437px;
+    height: 60px;
+    top: 119px;
+    left: 386px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-43 {
+    position: absolute;
+    width: 437px;
+    height: 50px;
+    top: 59px;
+    left: 386px;
+    font-family: var(--headline-headline-4-font-family);
+    font-weight: var(--headline-headline-4-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-4-font-size);
+    letter-spacing: var(--headline-headline-4-letter-spacing);
+    line-height: var(--headline-headline-4-line-height);
+    font-style: var(--headline-headline-4-font-style);
+  }
+  
+  .magazine-sample-main .icon-bookmark {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 25px;
+    left: 803px;
+  }
+  
+  .magazine-sample-main .art-design-2 {
+    position: absolute;
+    width: 267px;
+    height: 15px;
+    top: 29px;
+    left: 386px;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--purplepurple-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .image-10 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-260.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-6 {
+    top: 3120px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    left: 113px;
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .divider-horizontal-11 {
+    width: 798px;
+    height: 1px;
+    top: 244px;
+    left: 25px;
+    position: absolute;
+    background-color: var(--basegrey-15);
+  }
+  
+  .magazine-sample-main .text-wrapper-44 {
+    height: 15px;
+    top: 199px;
+    left: 490px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-heart-2 {
+    left: 470px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 200px;
+  }
+  
+  .magazine-sample-main .with-an-increase-in {
+    position: absolute;
+    width: 437px;
+    height: 40px;
+    top: 129px;
+    left: 386px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .science {
+    position: absolute;
+    width: 267px;
+    height: 15px;
+    top: 29px;
+    left: 386px;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--redred-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .image-11 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-259.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-7 {
+    top: 2875px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    left: 113px;
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-45 {
+    position: absolute;
+    width: 267px;
+    height: 15px;
+    top: 29px;
+    left: 386px;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--bluegreenbluegreen-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .image-12 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-258.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-8 {
+    top: 2630px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    left: 113px;
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-46 {
+    height: 15px;
+    top: 199px;
+    left: 497px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-heart-3 {
+    left: 477px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 200px;
+  }
+  
+  .magazine-sample-main .image-13 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-257.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-9 {
+    top: 2385px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    left: 113px;
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-47 {
+    height: 15px;
+    top: 199px;
+    left: 446px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-comment-2 {
+    top: 200px;
+    left: 426px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+  }
+  
+  .magazine-sample-main .bookmark {
+    position: absolute;
+    width: 14px;
+    height: 18px;
+    top: 1px;
+    left: 3px;
+  }
+  
+  .magazine-sample-main .image-14 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-256.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-10 {
+    top: 2140px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-4.svg);
+    position: absolute;
+    width: 848px;
+    height: 245px;
+    left: 113px;
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-48 {
+    height: 15px;
+    top: 199px;
+    left: 499px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .heart-wrapper {
+    left: 479px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    top: 200px;
+  }
+  
+  .magazine-sample-main .heart {
+    position: absolute;
+    width: 13px;
+    height: 12px;
+    top: 2px;
+    left: 1px;
+  }
+  
+  .magazine-sample-main .text-wrapper-49 {
+    height: 15px;
+    top: 199px;
+    left: 448px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .comment-wrapper {
+    top: 200px;
+    left: 428px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+  }
+  
+  .magazine-sample-main .comment {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    top: 2px;
+    left: 1px;
+  }
+  
+  .magazine-sample-main .flights {
+    position: absolute;
+    width: 267px;
+    height: 15px;
+    top: 29px;
+    left: 386px;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--blueblue-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .image-15 {
+    position: absolute;
+    width: 336px;
+    height: 195px;
+    top: 25px;
+    left: 25px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-192.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .element-11 {
+    position: absolute;
+    width: 1366px;
+    height: 270px;
+    top: 1810px;
+    left: 0;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-216.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .button-medium-text-2 {
+    all: unset;
+    box-sizing: border-box;
+    position: absolute;
+    width: 138px;
+    height: 40px;
+    top: 175px;
+    left: 614px;
+    background-color: var(--blueblue-75);
+    border-radius: 20px;
+  }
+  
+  .magazine-sample-main .the-big-bloom-or-ho {
+    position: absolute;
+    width: 946px;
+    height: 100px;
+    top: 49px;
+    left: 210px;
+    font-family: var(--headline-headline-2-font-family);
+    font-weight: var(--headline-headline-2-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-2-font-size);
+    text-align: center;
+    letter-spacing: var(--headline-headline-2-letter-spacing);
+    line-height: var(--headline-headline-2-line-height);
+    font-style: var(--headline-headline-2-font-style);
+  }
+  
+  .magazine-sample-main .element-12 {
+    top: 1580px;
+    left: 697px;
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-50 {
+    position: absolute;
+    width: 213px;
+    top: 124px;
+    left: 25px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .element-13 {
+    top: 1380px;
+    left: 697px;
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .overlap-10 {
+    position: absolute;
+    width: 628px;
+    height: 770px;
+    top: 980px;
+    left: 55px;
+  }
+  
+  .magazine-sample-main .element-14 {
+    top: 600px;
+    left: 350px;
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-51 {
+    white-space: nowrap;
+    position: absolute;
+    top: 124px;
+    left: 25px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .overlap-11 {
+    position: absolute;
+    width: 628px;
+    height: 770px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .element-15 {
+    top: 400px;
+    left: 350px;
+    position: absolute;
+    width: 263px;
+    height: 170px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .element-16 {
+    position: absolute;
+    width: 263px;
+    height: 370px;
+    top: 400px;
+    left: 58px;
+  }
+  
+  .magazine-sample-main .element-17 {
+    position: absolute;
+    width: 555px;
+    height: 370px;
+    top: 0;
+    left: 55px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-52 {
+    height: 15px;
+    top: 334px;
+    left: 499px;
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    line-height: var(--small-small-regular-text-line-height);
+    position: absolute;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    white-space: nowrap;
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-comment-3 {
+    top: 335px;
+    left: 479px;
+    position: absolute;
+    width: 15px;
+    height: 15px;
+  }
+  
+  .magazine-sample-main .even-as-the-ride-hai {
+    position: absolute;
+    height: 20px;
+    top: 331px;
+    left: 168px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-53 {
+    position: absolute;
+    height: 20px;
+    top: 331px;
+    left: 75px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .avatar {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 327px;
+    left: 35px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-189.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .overlap-12 {
+    position: absolute;
+    width: 555px;
+    height: 299px;
+    top: 28px;
+    left: 0;
+  }
+  
+  .magazine-sample-main .overlap-13 {
+    position: absolute;
+    width: 555px;
+    height: 299px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .divider-horizontal-12 {
+    width: 555px;
+    top: 286px;
+    left: 0;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .image-16 {
+    position: absolute;
+    width: 292px;
+    height: 299px;
+    top: 0;
+    left: 263px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-188.png);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .the-joy-of-replicas {
+    position: absolute;
+    width: 238px;
+    height: 90px;
+    top: 41px;
+    left: 35px;
+    font-family: var(--headline-headline-3-font-family);
+    font-weight: var(--headline-headline-3-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--headline-headline-3-font-size);
+    letter-spacing: var(--headline-headline-3-letter-spacing);
+    line-height: var(--headline-headline-3-line-height);
+    font-style: var(--headline-headline-3-font-style);
+  }
+  
+  .magazine-sample-main .the-year-old-self {
+    position: absolute;
+    width: 228px;
+    height: 80px;
+    top: 156px;
+    left: 35px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .cars {
+    position: absolute;
+    width: 228px;
+    height: 15px;
+    top: 6px;
+    left: 35px;
+    font-family: var(--category-font-family);
+    font-weight: var(--category-font-weight);
+    color: var(--greybluegreyblue-75);
+    font-size: var(--category-font-size);
+    letter-spacing: var(--category-letter-spacing);
+    line-height: var(--category-line-height);
+    font-style: var(--category-font-style);
+  }
+  
+  .magazine-sample-main .slice {
+    position: absolute;
+    width: 628px;
+    height: 398px;
+    top: 41px;
+    left: 0;
+  }
+  
+  .magazine-sample-main .element-18 {
+    position: absolute;
+    width: 263px;
+    height: 770px;
+    top: 980px;
+    left: 990px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background-1.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .text-wrapper-54 {
+    position: absolute;
+    height: 20px;
+    top: 735px;
+    left: 97px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basewhite);
+    font-size: var(--medium-medium-bold-text-font-size);
+    text-align: center;
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .divider-horizontal-13 {
+    width: 263px;
+    top: 724px;
+    left: 0;
+    background-color: var(--greybluegreyblue-50);
+    opacity: 0.5;
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .text-wrapper-55 {
+    position: absolute;
+    width: 138px;
+    top: 660px;
+    left: 90px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-56 {
+    top: 638px;
+    position: absolute;
+    width: 138px;
+    left: 90px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .image-17 {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    top: 635px;
+    left: 35px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-194.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .overlap-14 {
+    position: absolute;
+    width: 213px;
+    height: 84px;
+    top: 535px;
+    left: 25px;
+  }
+  
+  .magazine-sample-main .icon-quote {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .text-wrapper-57 {
+    position: absolute;
+    width: 203px;
+    height: 75px;
+    top: 9px;
+    left: 10px;
+    font-family: var(--headline-headline-4-font-family);
+    font-weight: var(--headline-headline-4-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-4-font-size);
+    letter-spacing: var(--headline-headline-4-letter-spacing);
+    line-height: var(--headline-headline-4-line-height);
+    font-style: var(--headline-headline-4-font-style);
+  }
+  
+  .magazine-sample-main .divider-horizontal-14 {
+    width: 213px;
+    top: 499px;
+    left: 25px;
+    background-color: var(--greybluegreyblue-50);
+    opacity: 0.5;
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .text-wrapper-58 {
+    position: absolute;
+    width: 138px;
+    top: 440px;
+    left: 90px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-59 {
+    top: 418px;
+    position: absolute;
+    width: 138px;
+    left: 90px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .image-18 {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    top: 415px;
+    left: 35px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-193.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .overlap-15 {
+    position: absolute;
+    width: 213px;
+    height: 84px;
+    top: 315px;
+    left: 25px;
+  }
+  
+  .magazine-sample-main .divider-horizontal-15 {
+    width: 213px;
+    top: 279px;
+    left: 25px;
+    background-color: var(--greybluegreyblue-50);
+    opacity: 0.5;
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .text-wrapper-60 {
+    position: absolute;
+    width: 138px;
+    top: 220px;
+    left: 90px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-61 {
+    top: 198px;
+    position: absolute;
+    width: 138px;
+    left: 90px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--greybluegreyblue-25);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .image-19 {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    top: 195px;
+    left: 35px;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/image-192-1.png);
+    background-size: cover;
+    background-position: 50% 50%;
+  }
+  
+  .magazine-sample-main .overlap-16 {
+    position: absolute;
+    width: 213px;
+    height: 84px;
+    top: 95px;
+    left: 25px;
+  }
+  
+  .magazine-sample-main .divider-horizontal-16 {
+    width: 263px;
+    top: 59px;
+    left: 0;
+    background-color: var(--greybluegreyblue-50);
+    opacity: 0.5;
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .columns {
+    position: absolute;
+    width: 213px;
+    height: 20px;
+    top: 19px;
+    left: 25px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .element-19 {
+    position: absolute;
+    width: 263px;
+    height: 370px;
+    top: 980px;
+    left: 697px;
+  }
+  
+  .magazine-sample-main .element-wrapper {
+    position: absolute;
+    width: 1383px;
+    height: 714px;
+    top: 190px;
+    left: 0;
+    background-color: var(--basegrey-100);
+  }
+  
+  .magazine-sample-main .element-20 {
+    position: absolute;
+    width: 1140px;
+    height: 570px;
+    top: 68px;
+    left: 134px;
+  }
+  
+  .magazine-sample-main .header {
+    position: absolute;
+    width: 1366px;
+    height: 190px;
+    top: 0;
+    left: 0;
+  }
+  
+  .magazine-sample-main .navbar-wrapper {
+    position: absolute;
+    width: 1366px;
+    height: 55px;
+    top: 135px;
+    left: 0;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .navbar {
+    position: relative;
+    width: 1137px;
+    height: 20px;
+    top: 17px;
+    left: 113px;
+    overflow: hidden;
+  }
+  
+  .magazine-sample-main .education {
+    left: 1052px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .health {
+    left: 948px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .people {
+    left: 847px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .sports {
+    left: 744px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .art-design-3 {
+    position: absolute;
+    top: -1px;
+    left: 597px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .moneys {
+    left: 487px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .travel {
+    left: 385px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .life {
+    left: 308px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .science-2 {
+    left: 201px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .opinion {
+    left: 89px;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .news {
+    left: 0;
+    position: absolute;
+    top: -1px;
+    font-family: var(--headline-headline-6-uppercase-font-family);
+    font-weight: var(--headline-headline-6-uppercase-font-weight);
+    color: var(--basewhite);
+    font-size: var(--headline-headline-6-uppercase-font-size);
+    letter-spacing: var(--headline-headline-6-uppercase-letter-spacing);
+    line-height: var(--headline-headline-6-uppercase-line-height);
+    white-space: nowrap;
+    font-style: var(--headline-headline-6-uppercase-font-style);
+  }
+  
+  .magazine-sample-main .overlap-17 {
+    position: absolute;
+    width: 1366px;
+    height: 135px;
+    top: 0;
+    left: 0;
+    background-image: url(https://c.animaapp.com/mepe82f8FlukQ1/img/background.svg);
+    background-size: 100% 100%;
+  }
+  
+  .magazine-sample-main .element-c {
+    position: absolute;
+    top: 82px;
+    left: 1209px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-weather-sun {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 83px;
+    left: 1179px;
+  }
+  
+  .magazine-sample-main .monday-january {
+    position: absolute;
+    width: 195px;
+    top: 82px;
+    left: 961px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .logo-uppercase-text {
+    position: absolute;
+    width: 184px;
+    height: 40px;
+    top: 73px;
+    left: 591px;
+  }
+  
+  .magazine-sample-main .boston-and-new-york {
+    position: absolute;
+    top: 90px;
+    left: 114px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .overlap-18 {
+    position: absolute;
+    width: 1140px;
+    height: 51px;
+    top: 0;
+    left: 113px;
+  }
+  
+  .magazine-sample-main .overlap-group-3 {
+    position: absolute;
+    width: 1140px;
+    height: 44px;
+    top: 7px;
+    left: 0;
+  }
+  
+  .magazine-sample-main .divider-horizontal-17 {
+    width: 1140px;
+    top: 43px;
+    left: 0;
+    background-color: var(--basegrey-15);
+    position: absolute;
+    height: 1px;
+  }
+  
+  .magazine-sample-main .image-wrapper {
+    position: absolute;
+    width: 66px;
+    height: 44px;
+    top: 0;
+    left: 848px;
+    background-color: var(--basegrey-30);
+  }
+  
+  .magazine-sample-main .image-20 {
+    position: absolute;
+    width: 60px;
+    height: 41px;
+    top: 3px;
+    left: 3px;
+  }
+  
+  .magazine-sample-main .text-wrapper-62 {
+    position: absolute;
+    top: 14px;
+    left: 1098px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-85);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-man {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 15px;
+    left: 1068px;
+  }
+  
+  .magazine-sample-main .text-wrapper-63 {
+    position: absolute;
+    width: 119px;
+    top: 25px;
+    left: 924px;
+    font-family: var(--small-small-regular-text-font-family);
+    font-weight: var(--small-small-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--small-small-regular-text-font-size);
+    letter-spacing: var(--small-small-regular-text-letter-spacing);
+    line-height: var(--small-small-regular-text-line-height);
+    font-style: var(--small-small-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-64 {
+    position: absolute;
+    width: 119px;
+    top: 10px;
+    left: 924px;
+    font-family: var(--small-small-bold-text-font-family);
+    font-weight: var(--small-small-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--small-small-bold-text-font-size);
+    letter-spacing: var(--small-small-bold-text-letter-spacing);
+    line-height: var(--small-small-bold-text-line-height);
+    font-style: var(--small-small-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .text-wrapper-65 {
+    position: absolute;
+    top: 14px;
+    left: 170px;
+    font-family: var(--medium-medium-regular-text-font-family);
+    font-weight: var(--medium-medium-regular-text-font-weight);
+    color: var(--basegrey-50);
+    font-size: var(--medium-medium-regular-text-font-size);
+    letter-spacing: var(--medium-medium-regular-text-letter-spacing);
+    line-height: var(--medium-medium-regular-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-regular-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-search {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 15px;
+    left: 140px;
+  }
+  
+  .magazine-sample-main .divider-vertical {
+    width: 1px;
+    height: 50px;
+    top: 0;
+    left: 114px;
+    position: absolute;
+    background-color: var(--basegrey-15);
+  }
+  
+  .magazine-sample-main .text-wrapper-66 {
+    position: absolute;
+    top: 14px;
+    left: 35px;
+    font-family: var(--medium-medium-bold-text-font-family);
+    font-weight: var(--medium-medium-bold-text-font-weight);
+    color: var(--basegrey-100);
+    font-size: var(--medium-medium-bold-text-font-size);
+    letter-spacing: var(--medium-medium-bold-text-letter-spacing);
+    line-height: var(--medium-medium-bold-text-line-height);
+    white-space: nowrap;
+    font-style: var(--medium-medium-bold-text-font-style);
+  }
+  
+  .magazine-sample-main .icon-hamburger-menu {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 15px;
+    left: 0;
+  }
+  
